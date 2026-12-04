@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ferrena Motors | Venta de automóviles, camionetas y motocicletas</title>
+<meta name="description" content="Ferrena Motors: automóviles, camionetas y motocicletas con catálogo al día y apartado directo por WhatsApp. Elige tu unidad y estrénala.">
+<meta name="theme-color" content="#0A0B0E">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Ferrena Motors">
+<meta property="og:title" content="Ferrena Motors | Automóviles, camionetas y motocicletas">
+<meta property="og:description" content="Existencias a la vista, trato directo por WhatsApp y tu unidad apartada con un solo mensaje.">
+<meta property="og:image" content="assets/og-ferrena.jpg">
+<meta property="og:image:alt" content="Escudo FM de Ferrena Motors">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ferrena Motors | Automóviles, camionetas y motocicletas">
+<meta name="twitter:description" content="Existencias a la vista, trato directo por WhatsApp y tu unidad apartada con un solo mensaje.">
+<meta name="twitter:image" content="assets/og-ferrena.jpg">
+<link rel="icon" type="image/png" href="assets/logo-escudo.png">
+<link rel="apple-touch-icon" href="assets/logo-escudo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600&family=Exo+2:ital,wght@1,700;1,800;1,900&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>
+/* Marca "js" para los estados iniciales de animación y respaldos de seguridad:
+   si script.js no arranca, todo el contenido se muestra igual. */
+(function(){var d=document.documentElement;d.classList.add('js');
+setTimeout(function(){d.classList.add('ready')},3000);
+setTimeout(function(){if(!d.classList.contains('booted'))d.classList.add('safe')},6000);})();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoDealer",
+  "name": "Ferrena Motors",
+  "telephone": "+52 476 586 6238",
+  "image": "assets/og-ferrena.jpg",
+  "description": "Venta de automóviles, camionetas y motocicletas con catálogo de existencias y apartado de unidades por WhatsApp.",
+  "knowsAbout": ["Automóviles", "Camionetas", "Motocicletas"]
+}
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+<body>
+
+<!-- Definiciones SVG reutilizables: planos técnicos y ruedas -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="wheel" viewBox="0 0 100 100">
+      <g>
+        <circle cx="50" cy="50" r="48"/>
+        <circle cx="50" cy="50" r="24"/>
+        <path d="M50 50 L50 26 M50 50 L72.8 42.6 M50 50 L64.1 69.4 M50 50 L35.9 69.4 M50 50 L27.2 42.6"/>
+        <circle cx="50" cy="50" r="5" stroke="#FF2A36"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="3s" repeatCount="indefinite"/>
+      </g>
+    </symbol>
+    <symbol id="wheel-m" viewBox="0 0 100 100">
+      <g>
+        <circle cx="50" cy="50" r="48"/>
+        <circle cx="50" cy="50" r="38" stroke-dasharray="6 5"/>
+        <path d="M50 50 L50 14 M50 50 L84 39 M50 50 L71 79 M50 50 L29 79 M50 50 L16 39"/>
+        <circle cx="50" cy="50" r="8" stroke="#FF2A36"/>
+        <animateTransform attributeName="transform" type="rotate" from="0 50 50" to="360 50 50" dur="2.4s" repeatCount="indefinite"/>
+      </g>
+    </symbol>
+    <!-- Cuerpos (trazo) -->
+    <symbol id="bp-auto" viewBox="0 0 600 240"><path pathLength="100" d="M28 180 L28 164 C28 154 40 150 62 146 L118 138 C140 112 178 92 232 88 L338 88 C388 90 420 112 446 134 L518 142 C552 148 572 160 572 178 L572 186 L494 186 A44 44 0 0 0 406 186 L194 186 A44 44 0 0 0 106 186 L28 186 Z"/></symbol>
+    <symbol id="bp-auto-d" viewBox="0 0 600 240"><path pathLength="100" d="M150 136 C172 112 202 98 238 96 L330 96 C374 98 402 116 424 136 Z"/><path pathLength="100" d="M290 96 L290 136"/></symbol>
+    <symbol id="bp-suv" viewBox="0 0 600 240"><path pathLength="100" d="M26 182 L26 150 C26 140 38 136 58 132 L120 124 C140 96 170 74 216 72 L420 72 C458 72 482 96 500 124 L544 132 C566 138 576 150 576 166 L576 182 L498 182 A42 42 0 0 0 414 182 L186 182 A42 42 0 0 0 102 182 L26 182 Z"/></symbol>
+    <symbol id="bp-suv-d" viewBox="0 0 600 240"><path pathLength="100" d="M150 124 C166 98 188 84 220 82 L296 82 L296 124 Z"/><path pathLength="100" d="M308 82 L416 82 C444 84 460 100 474 124 L308 124 Z"/></symbol>
+    <symbol id="bp-moto" viewBox="0 0 600 240"><path pathLength="100" d="M470 170 L436 84"/><path pathLength="100" d="M424 78 L454 70"/><path pathLength="100" d="M150 112 C176 100 206 100 226 114 L222 124 L156 126 Z"/><path pathLength="100" d="M244 130 L336 130 L352 164 L262 166 Z"/><path pathLength="100" d="M130 170 L262 150"/><path pathLength="100" d="M266 166 L420 150 L428 156 L270 172"/></symbol>
+    <symbol id="bp-moto-d" viewBox="0 0 600 240"><path pathLength="100" d="M222 108 C252 80 312 80 346 104 L372 120 L300 128 L226 124 Z"/><circle pathLength="100" cx="448" cy="98" r="12"/></symbol>
+    <!-- Vehículos completos (iconos pequeños) -->
+    <symbol id="v-auto" viewBox="0 0 600 240"><use href="#bp-auto"/><use href="#bp-auto-d"/><use href="#wheel" x="114" y="150" width="72" height="72"/><use href="#wheel" x="414" y="150" width="72" height="72"/></symbol>
+    <symbol id="v-suv" viewBox="0 0 600 240"><use href="#bp-suv"/><use href="#bp-suv-d"/><use href="#wheel" x="110" y="148" width="68" height="68"/><use href="#wheel" x="422" y="148" width="68" height="68"/></symbol>
+    <symbol id="v-moto" viewBox="0 0 600 240"><use href="#bp-moto"/><use href="#bp-moto-d"/><use href="#wheel-m" x="78" y="118" width="104" height="104"/><use href="#wheel-m" x="418" y="118" width="104" height="104"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Saltar al contenido</a>
+
+<!-- Cargador «Encendido» -->
+<div id="loader" role="status" aria-label="Cargando Ferrena Motors">
+  <div class="ld-half ld-top"></div>
+  <div class="ld-half ld-bot"></div>
+  <div class="ld-center">
+    <div class="ld-ring">
+      <svg viewBox="0 0 220 220" aria-hidden="true">
+        <circle class="ld-ticks" cx="110" cy="110" r="106"/>
+        <circle class="ld-track" cx="110" cy="110" r="98"/>
+        <circle class="ld-arc" cx="110" cy="110" r="98" pathLength="100" transform="rotate(-90 110 110)"/>
+      </svg>
+      <div class="ld-shield"><img src="assets/logo-escudo.png" width="120" height="109" alt="Escudo FM de Ferrena Motors"></div>
+    </div>
+    <p class="ld-rpm">RPM <b id="ld-rpm">0000</b></p>
+    <p class="ld-txt" id="ld-txt">ENCENDIENDO MOTOR</p>
+  </div>
+</div>
+
+<div class="bar" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+
+<!-- HUD: marchas + odómetro -->
+<aside class="hud" aria-hidden="true">
+  <ol class="gears">
+    <li data-g="N">N</li><li data-g="1">1</li><li data-g="2">2</li><li data-g="3">3</li><li data-g="4">4</li><li data-g="5">5</li><li data-g="6">6</li><li data-g="P">P</li>
+  </ol>
+  <div class="odo">KM <b id="odo">00000</b></div>
+</aside>
+<div class="gear-chip" aria-hidden="true"><span>MARCHA</span><b id="gear-chip">N</b></div>
+
+<!-- Encabezado -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#inicio" aria-label="Ferrena Motors, ir al inicio">
+      <img src="assets/logo-escudo.png" width="36" height="33" alt="Escudo FM de Ferrena Motors">
+      <span class="brand-t"><b>FERRENA</b><i><u></u>MOTORS<u></u></i></span>
+    </a>
+    <nav class="nav" aria-label="Principal">
+      <a href="#catalogo">Existencias</a><a href="#tipos">Tipos</a><a href="#apartado">Apartado</a><a href="#ventajas">Ventajas</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-p btn-sm hdr-cta" href="#contacto" data-wa data-msg="Hola Ferrena Motors, quiero mi unidad. ¿Qué tienen disponible?"><span>Quiero mi unidad</span></a>
+    <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" data-lenis-prevent hidden>
+  <nav aria-label="Menú móvil">
+    <a href="#catalogo" style="--i:0">Existencias</a>
+    <a href="#tipos" style="--i:1">Tipos</a>
+    <a href="#apartado" style="--i:2">Apartado</a>
+    <a href="#ventajas" style="--i:3">Ventajas</a>
+    <a href="#faq" style="--i:4">Preguntas</a>
+    <a href="#contacto" style="--i:5">Contacto</a>
+  </nav>
+  <a class="btn btn-p" href="#contacto" data-wa data-msg="Hola Ferrena Motors, quiero mi unidad. ¿Qué tienen disponible?" style="--i:6"><span>Quiero mi unidad</span></a>
+</div>
+
+<main id="main">
+
+<!-- S1 · HERO -->
+<section class="hero dark" id="inicio" data-gear="N" data-scrub="out" aria-labelledby="h1">
+  <canvas id="warp" aria-hidden="true"></canvas>
+  <div class="floor" aria-hidden="true"><div class="floor-plane"><i class="floor-mid"></i></div></div>
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-grain" aria-hidden="true"></div>
+
+  <div class="hero-in">
+    <div class="stage" aria-hidden="false">
+      <div class="stage-sc">
+        <div class="stage-tilt" id="tilt">
+          <svg class="tach" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+            <circle class="t-ring" cx="200" cy="200" r="197"/>
+            <g id="tach-g"></g>
+            <g class="needle"><path class="n-glow" d="M200 84 L200 28"/><path class="n-core" d="M200 84 L200 28"/></g>
+          </svg>
+          <div class="shield">
+            <div class="shield-box">
+              <img src="assets/logo-escudo.png" width="640" height="583" alt="Escudo FM de Ferrena Motors">
+            </div>
+            <i class="shield-shadow"></i>
+          </div>
+          <div class="sparks" aria-hidden="true">
+            <span class="sp" style="--t:7s;--r:41%;--s:1"><i></i></span>
+            <span class="sp" style="--t:9s;--r:47%;--s:-1"><i></i></span>
+            <span class="sp" style="--t:12s;--r:36%;--s:1"><i></i></span>
+            <span class="sp" style="--t:6s;--r:44%;--s:-1"><i></i></span>
+            <span class="sp" style="--t:15s;--r:49%;--s:1"><i></i></span>
+            <span class="sp" style="--t:10s;--r:39%;--s:-1"><i></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-txt">
+      <p class="chip"><i class="dot"></i> AUTOMÓVILES · CAMIONETAS · MOTOCICLETAS</p>
+      <h1 class="h1" id="h1">
+        <span class="ln"><span class="hw"><span style="--i:0">ARRANCA</span></span> <span class="hw"><span style="--i:1">CON</span></span></span>
+        <span class="ln"><span class="hw"><span style="--i:2">LA</span></span> <span class="hw"><span style="--i:3">UNIDAD</span></span></span>
+        <span class="ln"><span class="hw"><span style="--i:4">QUE</span></span> <span class="hw merece"><span style="--i:5" class="chrome">MERECES.</span><b class="tajo"></b></span></span>
+      </h1>
+      <p class="lead">Existencias a la vista, trato directo por WhatsApp y tu unidad apartada con un solo mensaje. Tú eliges; nosotros te la guardamos.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="#catalogo" data-wa data-msg="Hola Ferrena Motors, estoy listo para estrenar. ¿Qué unidades tienen disponibles?"><span>Estoy listo para estrenar</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-s" href="#catalogo"><span>Ver existencias</span></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-foot" aria-hidden="true">
+    <div class="marq"><div class="marq-track"><span>AUTOMÓVILES • CAMIONETAS • MOTOCICLETAS • APARTA TU UNIDAD • AUTOMÓVILES • CAMIONETAS • MOTOCICLETAS • APARTA TU UNIDAD •&nbsp;</span><span>AUTOMÓVILES • CAMIONETAS • MOTOCICLETAS • APARTA TU UNIDAD • AUTOMÓVILES • CAMIONETAS • MOTOCICLETAS • APARTA TU UNIDAD •&nbsp;</span></div></div>
+    <div class="scroll-hint"><span>Desliza</span><i></i></div>
+  </div>
+</section>
+
+<!-- S2 · DECLARACIÓN -->
+<section class="decl-wrap dark" id="marca" data-gear="1" data-scrub="pin" aria-labelledby="h-marca">
+  <div class="pin-in decl-in">
+    <div class="decl-bg" aria-hidden="true">
+      <span class="fm-big">FM</span>
+      <i class="beam b1"></i><i class="beam b2"></i><i class="beam b3"></i>
+    </div>
+    <div class="wrap">
+      <h2 class="vh" id="h-marca">Nuestra declaración</h2>
+      <p class="eyebrow" data-rv="up">01 · LA MARCA</p>
+      <p class="decl" id="decl">Detrás de cada unidad hay un momento: la primera vez que giras la <span class="hot">llave</span>, aceleras y sientes que todo <span class="hot">cambia</span>. En Ferrena Motors te acercamos a ese momento sin vueltas: existencias claras, trato directo y tu unidad apartada con un mensaje.</p>
+      <div class="cifras">
+        <div class="cifra" data-rv="up"><b data-count="3">3</b><span>tipos de unidad</span></div>
+        <div class="cifra" data-rv="up" style="--d:120"><b data-count="1">1</b><span>mensaje para apartar la tuya</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S3 · TIPOS -->
+<section class="tipos dark" id="tipos" data-gear="2" aria-labelledby="h-tipos">
+  <div class="tipos-wrap" data-scrub="pin">
+    <div class="pin-in tipos-in">
+      <header class="sec-head wrap">
+        <p class="eyebrow" data-rv="up">02 · TIPOS DE UNIDAD</p>
+        <h2 id="h-tipos" data-rv="words">ELIGE TU FORMA DE AVANZAR</h2>
+        <p class="sec-sub" data-rv="up" style="--d:150">Tres mundos, un solo lugar. Escoge el tuyo y mira lo que hay hoy.</p>
+      </header>
+
+      <div class="tipos-track" id="tipos-track">
+        <article class="panel" data-rv="draw" data-n="1" aria-labelledby="p1">
+          <span class="corner c-tl"></span><span class="corner c-br"></span>
+          <span class="big-n" aria-hidden="true">01</span>
+          <svg class="bp" viewBox="0 0 600 240" aria-hidden="true" focusable="false">
+            <use class="draw cromo" href="#bp-auto" width="600" height="240"/>
+            <use class="draw rojo" href="#bp-auto-d" width="600" height="240"/>
+            <use class="wh" href="#wheel" x="114" y="150" width="72" height="72"/>
+            <use class="wh" href="#wheel" x="414" y="150" width="72" height="72"/>
+            <g class="cota"><path d="M28 220H572M28 213V227M572 213V227M28 220l9-4v8zM572 220l-9-4v8z"/><text x="300" y="212" text-anchor="middle">PLANO 01 · AUTOMÓVIL</text></g>
+          </svg>
+          <div class="panel-txt">
+            <h3 id="p1"><span>01</span> Automóviles</h3>
+            <p>Para la ciudad, el trabajo y las salidas largas. Comodidad, estilo y buen paso en cada trayecto.</p>
+            <a class="btn btn-s btn-sm" href="#catalogo" data-filter="auto"><span>Ver automóviles</span></a>
+          </div>
+        </article>
+        <article class="panel" data-rv="draw" data-n="2" aria-labelledby="p2">
+          <span class="corner c-tl"></span><span class="corner c-br"></span>
+          <span class="big-n" aria-hidden="true">02</span>
+          <svg class="bp" viewBox="0 0 600 240" aria-hidden="true" focusable="false">
+            <use class="draw cromo" href="#bp-suv" width="600" height="240"/>
+            <use class="draw rojo" href="#bp-suv-d" width="600" height="240"/>
+            <use class="wh" href="#wheel" x="110" y="148" width="68" height="68"/>
+            <use class="wh" href="#wheel" x="422" y="148" width="68" height="68"/>
+            <g class="cota"><path d="M26 220H576M26 213V227M576 213V227M26 220l9-4v8zM576 220l-9-4v8z"/><text x="300" y="212" text-anchor="middle">PLANO 02 · CAMIONETA</text></g>
+          </svg>
+          <div class="panel-txt">
+            <h3 id="p2"><span>02</span> Camionetas</h3>
+            <p>Espacio, presencia y fuerza para la familia, la chamba o la aventura.</p>
+            <a class="btn btn-s btn-sm" href="#catalogo" data-filter="camioneta"><span>Ver camionetas</span></a>
+          </div>
+        </article>
+        <article class="panel" data-rv="draw" data-n="3" aria-labelledby="p3">
+          <span class="corner c-tl"></span><span class="corner c-br"></span>
+          <span class="big-n" aria-hidden="true">03</span>
+          <svg class="bp" viewBox="0 0 600 240" aria-hidden="true" focusable="false">
+            <use class="draw cromo" href="#bp-moto" width="600" height="240"/>
+            <use class="draw rojo" href="#bp-moto-d" width="600" height="240"/>
+            <use class="wh" href="#wheel-m" x="78" y="118" width="104" height="104"/>
+            <use class="wh" href="#wheel-m" x="418" y="118" width="104" height="104"/>
+            <g class="cota"><path d="M78 232H522M78 225V239M522 225V239M78 232l9-4v8zM522 232l-9-4v8z"/><text x="300" y="226" text-anchor="middle">PLANO 03 · MOTOCICLETA</text></g>
+          </svg>
+          <div class="panel-txt">
+            <h3 id="p3"><span>03</span> Motocicletas</h3>
+            <p>Agilidad y libertad para moverte a tu ritmo, sin que el tráfico te marque el paso.</p>
+            <a class="btn btn-s btn-sm" href="#catalogo" data-filter="moto"><span>Ver motocicletas</span></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="tipos-prog" aria-hidden="true"><span id="tipos-n">01 / 03</span><i><b></b></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- S4 · CATÁLOGO -->
+<section class="cat light edge-up" id="catalogo" data-gear="3" aria-labelledby="h-cat">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-rv="up">03 · EXISTENCIAS</p>
+      <h2 id="h-cat" data-rv="words">LO QUE HAY HOY EN FERRENA</h2>
+      <p class="sec-sub" data-rv="up" style="--d:150">Catálogo al día. Si una unidad te enamora, apártala en un toque.</p>
+    </header>
+
+    <div class="cat-bar" id="cat-bar">
+      <div class="chips" role="group" aria-label="Filtrar por tipo">
+        <button class="chip-f on" type="button" data-f="todos" aria-pressed="true">Todos <em id="n-todos">0</em></button>
+        <button class="chip-f" type="button" data-f="auto" aria-pressed="false">Automóviles <em id="n-auto">0</em></button>
+        <button class="chip-f" type="button" data-f="camioneta" aria-pressed="false">Camionetas <em id="n-camioneta">0</em></button>
+        <button class="chip-f" type="button" data-f="moto" aria-pressed="false">Motocicletas <em id="n-moto">0</em></button>
+      </div>
+      <div class="ctrls">
+        <label class="fld"><span class="vh">Buscar unidad</span><input type="search" id="cat-q" placeholder="Buscar unidad…" autocomplete="off"></label>
+        <label class="fld"><span class="vh">Ordenar por</span>
+          <select id="cat-sort"><option value="rec">Recientes</option><option value="pa">Precio ↑</option><option value="pd">Precio ↓</option><option value="anio">Año</option></select>
+        </label>
+      </div>
+    </div>
+
+    <p class="cat-count" id="cat-count" aria-live="polite">Sin unidades por ahora</p>
+
+    <div class="grid" id="cat-grid">
+      <!-- Estado vacío real: tarjetas hueco (el JS las reemplaza cuando hay inventario) -->
+      <article class="ghost glow" data-tipo="auto">
+        <span class="corner c-tl"></span><span class="corner c-br"></span>
+        <div class="ghost-art"><svg viewBox="0 0 600 240" aria-hidden="true" focusable="false"><use href="#v-auto"/></svg></div>
+        <p class="ghost-tag">TU PRÓXIMA UNIDAD</p>
+        <h3>Automóviles</h3>
+        <p>Estamos acomodando las existencias de hoy. Pregúntanos qué acaba de llegar.</p>
+        <a class="btn btn-p btn-sm" href="#contacto" data-wa data-msg="Hola Ferrena Motors, ¿qué automóviles hay hoy?"><span>Dime qué hay hoy</span></a>
+      </article>
+      <article class="ghost glow" data-tipo="camioneta">
+        <span class="corner c-tl"></span><span class="corner c-br"></span>
+        <div class="ghost-art"><svg viewBox="0 0 600 240" aria-hidden="true" focusable="false"><use href="#v-suv"/></svg></div>
+        <p class="ghost-tag">TU PRÓXIMA UNIDAD</p>
+        <h3>Camionetas</h3>
+        <p>Estamos acomodando las existencias de hoy. Pregúntanos qué acaba de llegar.</p>
+        <a class="btn btn-p btn-sm" href="#contacto" data-wa data-msg="Hola Ferrena Motors, ¿qué camionetas hay hoy?"><span>Dime qué hay hoy</span></a>
+      </article>
+      <article class="ghost glow" data-tipo="moto">
+        <span class="corner c-tl"></span><span class="corner c-br"></span>
+        <div class="ghost-art"><svg viewBox="0 0 600 240" aria-hidden="true" focusable="false"><use href="#v-moto"/></svg></div>
+        <p class="ghost-tag">TU PRÓXIMA UNIDAD</p>
+        <h3>Motocicletas</h3>
+        <p>Estamos acomodando las existencias de hoy. Pregúntanos qué acaba de llegar.</p>
+        <a class="btn btn-p btn-sm" href="#contacto" data-wa data-msg="Hola Ferrena Motors, ¿qué motocicletas hay hoy?"><span>Dime qué hay hoy</span></a>
+      </article>
+    </div>
+    <p class="cat-note" id="cat-note">Las unidades aparecerán aquí en cuanto el catálogo se actualice.</p>
+  </div>
+</section>
+
+<!-- S5 · FAROS -->
+<section class="faros-wrap dark edge-dn" id="faros" data-gear="4" data-scrub="pin" data-ranges="q:0-.6;lit:.3-1;txt:.55-1" aria-labelledby="h-faros">
+  <div class="pin-in faros-in">
+    <div class="frame">
+      <div class="night" aria-hidden="true">
+        <div class="floor"><div class="floor-plane"><i class="floor-mid"></i></div></div>
+        <i class="cone cone-l"></i><i class="cone cone-r"></i>
+        <i class="lamp lamp-l"></i><i class="lamp lamp-r"></i>
+        <i class="flare fl-l"></i><i class="flare fl-r"></i>
+        <i class="reflect"></i>
+        <img class="faros-shield" src="assets/logo-escudo.png" width="640" height="583" alt="" loading="lazy">
+      </div>
+      <div class="faros-txt wrap">
+        <h2 id="h-faros" class="fw">
+          <span class="fwd" style="--i:0">CUANDO</span> <span class="fwd" style="--i:1">ENCIENDES,</span> <span class="fwd" style="--i:2">TODO</span> <span class="fwd" style="--i:3">CAMBIA.</span>
+        </h2>
+        <p class="fp" style="--i:5">Deja que el camino te hable. Nosotros nos encargamos de que llegues a tu unidad sin vueltas.</p>
+        <a class="btn btn-p fcta" style="--i:7" href="#contacto" data-wa data-msg="Hola Ferrena Motors, quiero estrenar. ¿Qué me recomiendan?"><span>Quiero estrenar ya</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S6 · APARTADO -->
+<section class="apt dark" id="apartado" data-gear="5" aria-labelledby="h-apt">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-rv="up">04 · APARTADO</p>
+      <h2 id="h-apt" data-rv="words">APARTA TU UNIDAD EN 3 PASOS</h2>
+    </header>
+    <div class="apt-grid" id="apt-grid" data-scrub="pass" data-step="1">
+      <div class="phone-col" aria-hidden="true">
+        <div class="phone">
+          <i class="ph-island"></i>
+          <div class="ph-screen">
+            <div class="wa-head"><img src="assets/logo-escudo.png" width="36" height="33" alt=""><div><b>Ferrena Motors</b><small>en línea</small></div></div>
+            <div class="wa-body">
+              <p class="msg out b" data-b="1">Hola Ferrena Motors 👋 quiero apartar esta unidad.</p>
+              <p class="msg in b" data-b="2">¡Claro! Con gusto te ayudamos a apartarla.</p>
+              <p class="msg out b" data-b="3">Perfecto, coordinemos para que la veas.</p>
+              <p class="msg in typing" id="typing"><i></i><i></i><i></i></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <ol class="steps">
+        <li class="step" data-s="1">
+          <i class="rail"></i>
+          <span class="step-n" aria-hidden="true">01</span>
+          <h3>Explora las existencias</h3>
+          <p>Filtra por tipo y encuentra la que va contigo.</p>
+          <p class="msg out m-b">Hola Ferrena Motors 👋 quiero apartar esta unidad.</p>
+        </li>
+        <li class="step" data-s="2">
+          <i class="rail"></i>
+          <span class="step-n" aria-hidden="true">02</span>
+          <h3>Apártala con un mensaje</h3>
+          <p>Pulsa “Apartar mi unidad” y abrimos WhatsApp con todo listo.</p>
+          <p class="msg in m-b">¡Claro! Con gusto te ayudamos a apartarla.</p>
+        </li>
+        <li class="step" data-s="3">
+          <i class="rail"></i>
+          <span class="step-n" aria-hidden="true">03</span>
+          <h3>Coordina y estrena</h3>
+          <p>Te ayudamos a ver tu unidad y dar el siguiente paso con tranquilidad.</p>
+          <p class="msg out m-b">Perfecto, coordinemos para que la veas.</p>
+          <a class="btn btn-p" href="#contacto" data-wa data-msg="Hola Ferrena Motors, quiero apartar una unidad. ¿Cómo empezamos?"><span>Quiero apartar la mía</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- S7 · VENTAJAS -->
+<section class="adv light edge-up" id="ventajas" data-gear="6" aria-labelledby="h-adv">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-rv="up">05 · VENTAJAS</p>
+      <h2 id="h-adv" data-rv="words">HECHO PARA QUE COMPRAR SEA FÁCIL</h2>
+    </header>
+    <div class="bento">
+      <article class="bx bx-a glow" data-rv="zoom">
+        <span class="corner c-tl"></span><span class="corner c-br"></span>
+        <h3>Existencias al día</h3>
+        <p>Ves lo que hay hoy con su estado a la vista: disponible o apartado, sin adivinar.</p>
+        <div class="deco-list" aria-hidden="true">
+          <div class="drow"><i class="bar"></i><i class="bar s"></i><span class="pill-s" style="--k:0"><em>Disponible</em><em>Apartado</em></span></div>
+          <div class="drow"><i class="bar"></i><i class="bar s"></i><span class="pill-s" style="--k:1"><em>Disponible</em><em>Apartado</em></span></div>
+          <div class="drow"><i class="bar"></i><i class="bar s"></i><span class="pill-s" style="--k:2"><em>Disponible</em><em>Apartado</em></span></div>
+        </div>
+      </article>
+      <article class="bx bx-b glow" data-rv="zoom" style="--d:100">
+        <span class="corner c-tl"></span><span class="corner c-br"></span>
+        <svg class="ring-ok" viewBox="0 0 80 80" aria-hidden="true"><circle class="r-bg" cx="40" cy="40" r="32" pathLength="100"/><circle class="r-fg" cx="40" cy="40" r="32" pathLength="100" transform="rotate(-90 40 40)"/><path class="r-ck" d="M26 41 L36 51 L55 30" pathLength="100"/></svg>
+        <h3>Apartado sin vueltas</h3>
+        <p>Un mensaje y tu unidad queda apartada. Sin filas, sin papeleo para empezar.</p>
+      </article>
+      <article class="bx bx-c glow" data-rv="zoom" style="--d:200">
+        <span class="corner c-tl"></span><span class="corner c-br"></span>
+        <div class="bub" aria-hidden="true"><span class="bub-t">Hola, ¿sigue disponible?</span><span class="bub-d"><i></i><i></i><i></i></span></div>
+        <h3>WhatsApp directo</h3>
+        <p>Hablas con una persona, no con un formulario eterno.</p>
+      </article>
+      <article class="bx bx-d glow" data-rv="zoom" style="--d:300">
+        <span class="corner c-tl"></span><span class="corner c-br"></span>
+        <div class="tri" aria-hidden="true">
+          <svg viewBox="0 0 600 240" class="t1"><use href="#v-auto"/></svg>
+          <svg viewBox="0 0 600 240" class="t2"><use href="#v-suv"/></svg>
+          <svg viewBox="0 0 600 240" class="t3"><use href="#v-moto"/></svg>
+        </div>
+        <h3>Tres tipos, un solo lugar</h3>
+        <p>Automóviles, camionetas y motocicletas sin cambiar de página.</p>
+      </article>
+      <article class="bx bx-e glow" data-rv="zoom" style="--d:400">
+        <span class="corner c-tl"></span><span class="corner c-br"></span>
+        <div class="specs" aria-hidden="true">
+          <div><span>Año</span><i style="--w:78%"></i></div>
+          <div><span>Kilometraje</span><i style="--w:56%"></i></div>
+          <div><span>Transmisión</span><i style="--w:88%"></i></div>
+          <div><span>Combustible</span><i style="--w:64%"></i></div>
+        </div>
+        <h3>Información clara</h3>
+        <p>Año, kilometraje, transmisión y más, a la vista en cada unidad.</p>
+      </article>
+    </div>
+    <div class="center-cta" data-rv="up">
+      <a class="btn btn-p" href="#catalogo"><span>Quiero ver las existencias</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- S7b · CINTA DE MARCA -->
+<section class="band dark edge-dn" aria-hidden="true">
+  <div class="band-row" data-dir="-1"><span>NO ES SOLO UN VEHÍCULO • ES TU SIGUIENTE CAPÍTULO • NO ES SOLO UN VEHÍCULO • ES TU SIGUIENTE CAPÍTULO • </span><span>NO ES SOLO UN VEHÍCULO • ES TU SIGUIENTE CAPÍTULO • NO ES SOLO UN VEHÍCULO • ES TU SIGUIENTE CAPÍTULO • </span></div>
+  <div class="band-row" data-dir="1"><span>NO ES SOLO UN VEHÍCULO • ES TU SIGUIENTE CAPÍTULO • NO ES SOLO UN VEHÍCULO • ES TU SIGUIENTE CAPÍTULO • </span><span>NO ES SOLO UN VEHÍCULO • ES TU SIGUIENTE CAPÍTULO • NO ES SOLO UN VEHÍCULO • ES TU SIGUIENTE CAPÍTULO • </span></div>
+</section>
+
+<!-- S8 · MATCH -->
+<section class="match dark" id="match" data-gear="6" aria-labelledby="h-match">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-rv="up">06 · TU MATCH</p>
+      <h2 id="h-match" data-rv="words">¿CUÁL ES LA TUYA? DÉJANOS AYUDARTE</h2>
+    </header>
+    <div class="quiz glow" id="quiz" data-rv="up">
+      <div class="q-head">
+        <svg class="q-arc" viewBox="0 0 60 60" aria-hidden="true"><circle class="qa-bg" cx="30" cy="30" r="25" pathLength="100"/><circle class="qa-fg" id="q-arc" cx="30" cy="30" r="25" pathLength="100" transform="rotate(-90 30 30)"/></svg>
+        <span class="q-num" id="q-num">1 / 3</span>
+      </div>
+
+      <div class="q-stage">
+        <fieldset class="q-step on" data-q="1">
+          <legend>¿Qué estás buscando?</legend>
+          <div class="opts opts-3">
+            <button type="button" class="opt opt-v" data-k="tipo" data-v="auto" data-l="Automóvil"><svg viewBox="0 0 600 240" aria-hidden="true"><use href="#v-auto"/></svg><span>Automóvil</span></button>
+            <button type="button" class="opt opt-v" data-k="tipo" data-v="camioneta" data-l="Camioneta"><svg viewBox="0 0 600 240" aria-hidden="true"><use href="#v-suv"/></svg><span>Camioneta</span></button>
+            <button type="button" class="opt opt-v" data-k="tipo" data-v="moto" data-l="Motocicleta"><svg viewBox="0 0 600 240" aria-hidden="true"><use href="#v-moto"/></svg><span>Motocicleta</span></button>
+          </div>
+        </fieldset>
+        <fieldset class="q-step" data-q="2">
+          <legend>¿Para qué la usarás?</legend>
+          <div class="opts opts-4">
+            <button type="button" class="opt" data-k="uso" data-l="Ciudad y diario"><span>Ciudad y diario</span></button>
+            <button type="button" class="opt" data-k="uso" data-l="Trabajo"><span>Trabajo</span></button>
+            <button type="button" class="opt" data-k="uso" data-l="Familia"><span>Familia</span></button>
+            <button type="button" class="opt" data-k="uso" data-l="Aventura"><span>Aventura</span></button>
+          </div>
+        </fieldset>
+        <fieldset class="q-step" data-q="3">
+          <legend>¿Cuánto te gustaría invertir?</legend>
+          <div class="opts opts-5">
+            <button type="button" class="opt" data-k="pres" data-l="Hasta $150,000"><span>Hasta $150,000</span></button>
+            <button type="button" class="opt" data-k="pres" data-l="$150,000–$300,000"><span>$150,000–$300,000</span></button>
+            <button type="button" class="opt" data-k="pres" data-l="$300,000–$500,000"><span>$300,000–$500,000</span></button>
+            <button type="button" class="opt" data-k="pres" data-l="Más de $500,000"><span>Más de $500,000</span></button>
+            <button type="button" class="opt" data-k="pres" data-l="Aún no lo sé"><span>Aún no lo sé</span></button>
+          </div>
+        </fieldset>
+        <div class="q-step q-res" data-q="4" aria-live="polite">
+          <svg class="dial" viewBox="0 0 120 120" aria-hidden="true"><circle class="d-bg" cx="60" cy="60" r="50" pathLength="100"/><circle class="d-fg" cx="60" cy="60" r="50" pathLength="100" transform="rotate(-90 60 60)"/><text x="60" y="68" text-anchor="middle">100%</text></svg>
+          <p class="res-t">Tu perfil: <b id="res-p"></b></p>
+          <div class="cta-row ctr">
+            <a class="btn btn-p" href="#contacto" id="res-wa" data-wa data-msg=""><span>Dime cuál me conviene</span></a>
+            <a class="btn btn-s" href="#catalogo" id="res-cat"><span>Ver en el catálogo</span></a>
+          </div>
+          <button type="button" class="q-reset" id="q-reset">Volver a empezar</button>
+        </div>
+      </div>
+      <button type="button" class="q-back" id="q-back" hidden>← Atrás</button>
+    </div>
+  </div>
+</section>
+
+<!-- S9 · PREGUNTAS -->
+<section class="faq light edge-up" id="faq" data-gear="6" aria-labelledby="h-faq">
+  <div class="wrap narrow">
+    <header class="sec-head">
+      <p class="eyebrow" data-rv="up">FAQ</p>
+      <h2 id="h-faq" data-rv="words">PREGUNTAS FRECUENTES</h2>
+    </header>
+    <div class="acc" id="acc" data-rv="up">
+      <details open><summary>¿Cómo aparto una unidad?</summary><div class="ans"><div><p>Elige la unidad en el catálogo, pulsa “Apartar mi unidad” y abrimos WhatsApp con el mensaje listo para enviar.</p></div></div></details>
+      <details><summary>¿Qué tipos de vehículos manejan?</summary><div class="ans"><div><p>Manejamos automóviles, camionetas y motocicletas.</p></div></div></details>
+      <details><summary>¿El catálogo está actualizado?</summary><div class="ans"><div><p>Lo actualizamos constantemente; si una unidad ya no está disponible, te lo confirmamos por WhatsApp.</p></div></div></details>
+      <details><summary>¿Puedo preguntar por una unidad que no veo?</summary><div class="ans"><div><p>Claro, escríbenos y te decimos qué hay y qué viene.</p></div></div></details>
+      <details><summary>¿Qué opciones de pago hay?</summary><div class="ans"><div><p>Pregúntanos por WhatsApp las opciones disponibles para la unidad que te interese.</p></div></div></details>
+    </div>
+    <div class="center-cta" data-rv="up">
+      <a class="btn btn-p" href="#contacto" data-wa data-msg="Hola Ferrena Motors, tengo una duda."><span>Tengo otra duda, escríbanme</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- S10 · CONTACTO -->
+<section class="contact dark edge-dn" id="contacto" data-gear="P" aria-labelledby="h-con">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="eyebrow" data-rv="up">07 · CONTACTO</p>
+      <h2 id="h-con" data-rv="words">¿LISTO PARA ESTRENAR?</h2>
+    </header>
+    <div class="con-grid">
+      <div class="con-left" data-rv="left">
+        <div class="shield3d" aria-hidden="true"><i class="halo"></i><img src="assets/logo-escudo.png" width="640" height="583" alt="" loading="lazy"></div>
+        <ul class="con-data">
+          <li><span>WhatsApp y teléfono</span><a href="tel:+524765866238">+52 476 586 6238</a></li>
+        </ul>
+        <a class="btn btn-s" href="#contacto" data-wa data-msg="Hola Ferrena Motors, quiero información de sus unidades."><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg><span>Escríbenos por WhatsApp</span></a>
+      </div>
+      <form class="con-form glass glow" id="con-form" novalidate data-rv="right">
+        <label class="f"><span>Nombre *</span><input type="text" name="nombre" id="c-nombre" autocomplete="name" required minlength="2" placeholder="¿Cómo te llamas?"></label>
+        <label class="f"><span>¿Qué buscas?</span>
+          <select name="tipo" id="c-tipo"><option>Automóvil</option><option>Camioneta</option><option>Motocicleta</option><option>Aún no lo sé</option></select>
+        </label>
+        <label class="f"><span>Mensaje</span><textarea name="mensaje" id="c-msg" rows="4" placeholder="Cuéntanos qué tienes en mente"></textarea></label>
+        <p class="f-err" id="c-err" role="alert"></p>
+        <button class="btn btn-p btn-wide" type="submit" data-submit><span>Hablar con un asesor por WhatsApp</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></button>
+        <p class="f-ok" id="c-ok" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- S11 · PIE -->
+<footer class="foot dark">
+  <div class="wrap foot-in">
+    <div class="plate" data-admin-trigger><img src="assets/logo.png" width="180" height="120" alt="Logotipo de Ferrena Motors: escudo FM, automóviles, camionetas y motocicletas" loading="lazy"></div>
+    <nav class="foot-nav" aria-label="Pie de página">
+      <a href="#inicio">Inicio</a><a href="#catalogo">Existencias</a><a href="#tipos">Tipos</a><a href="#apartado">Apartado</a><a href="#ventajas">Ventajas</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a>
+    </nav>
+    <button class="up" id="up" type="button"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" style="transform:rotate(-90deg)"><use href="#i-arrow"/></svg><span>Subir</span></button>
+    <p class="copy">© 2026 Ferrena Motors. Todos los derechos reservados.</p>
+  </div>
+  <div class="foot-giant" data-scrub="pass" aria-hidden="true"><span>FERRENA</span></div>
+</footer>
+
+<!-- WhatsApp flotante -->
+<a class="wa-float" href="#contacto" data-wa data-msg="Hola Ferrena Motors, quiero información de sus unidades." aria-label="Escribir a Ferrena Motors por WhatsApp">
+  <span class="wa-wave"></span><span class="wa-wave w2"></span>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+  <em class="wa-lab">¿Te ayudo?</em>
+</a>
+
+<!-- Modal de apartado -->
+<dialog class="dlg" id="dlg-apartar" data-lenis-prevent aria-labelledby="dlg-t">
+  <form id="apt-form" novalidate>
+    <button class="dlg-x" type="button" data-close aria-label="Cerrar">×</button>
+    <p class="eyebrow">APARTADO</p>
+    <h3 id="dlg-t">Apartar mi unidad</h3>
+    <p class="dlg-unit" id="dlg-unit"></p>
+    <label class="f"><span>Nombre *</span><input type="text" id="a-nombre" required minlength="2" autocomplete="name" placeholder="¿Cómo te llamas?"></label>
+    <label class="f"><span>¿Cuándo puedes venir a verla?</span>
+      <select id="a-cuando"><option>Hoy</option><option>Mañana</option><option>Esta semana</option><option>Aún no lo sé</option></select>
+    </label>
+    <label class="f"><span>Comentarios</span><textarea id="a-com" rows="3" placeholder="Algo que quieras que sepamos"></textarea></label>
+    <p class="f-err" id="a-err" role="alert"></p>
+    <button class="btn btn-p btn-wide" type="submit" data-submit><span id="a-btn">Apartar por WhatsApp</span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></button>
+  </form>
+</dialog>
+
+<!-- Panel de inventario del dueño (#admin o triple clic en la placa del pie) -->
+<dialog class="dlg dlg-wide" id="dlg-admin" data-lenis-prevent aria-labelledby="adm-t">
+  <div class="adm">
+    <button class="dlg-x" type="button" data-close aria-label="Cerrar">×</button>
+    <p class="eyebrow">PANEL DEL DUEÑO</p>
+    <h3 id="adm-t">Inventario de Ferrena Motors</h3>
+    <p class="adm-help">Los cambios se ven en este navegador. Para publicarlos para todos, pega el JSON en INVENTARIO (script.js) o enlaza INVENTARIO_URL.</p>
+    <form id="adm-form" class="adm-form" novalidate>
+      <label class="f"><span>Tipo</span><select id="x-tipo"><option value="auto">Automóvil</option><option value="camioneta">Camioneta</option><option value="moto">Motocicleta</option></select></label>
+      <label class="f"><span>Marca *</span><input id="x-marca" required></label>
+      <label class="f"><span>Modelo *</span><input id="x-modelo" required></label>
+      <label class="f"><span>Año</span><input id="x-anio" type="number" min="1950" max="2100"></label>
+      <label class="f"><span>Precio (MXN)</span><input id="x-precio" type="number" min="0"></label>
+      <label class="f"><span>Kilometraje</span><input id="x-km" type="number" min="0"></label>
+      <label class="f"><span>Transmisión</span><input id="x-trans" placeholder="Manual / Automática"></label>
+      <label class="f"><span>Combustible</span><input id="x-comb" placeholder="Gasolina…"></label>
+      <label class="f"><span>Color</span><input id="x-color"></label>
+      <label class="f"><span>Estado</span><select id="x-estado"><option value="disponible">Disponible</option><option value="apartado">Apartado</option><option value="vendido">Vendido</option></select></label>
+      <label class="f f-w"><span>Foto (URL o ruta)</span><input id="x-foto" placeholder="assets/img/mi-unidad.jpg"></label>
+      <label class="f f-w"><span>…o archivo local (se reduce a 900 px)</span><input id="x-file" type="file" accept="image/*"></label>
+      <label class="f f-w"><span>Descripción</span><textarea id="x-desc" rows="2"></textarea></label>
+      <p class="f-err f-w" id="x-err" role="alert"></p>
+      <button class="btn btn-p f-w" type="submit"><span>Agregar unidad</span></button>
+    </form>
+    <h4>Unidades guardadas</h4>
+    <ul class="adm-list" id="adm-list"></ul>
+    <div class="adm-act">
+      <button class="btn btn-s btn-sm" type="button" id="adm-copy"><span>Copiar JSON</span></button>
+      <button class="btn btn-s btn-sm" type="button" id="adm-dl"><span>Descargar inventario.json</span></button>
+    </div>
+    <p class="f-ok" id="adm-msg" role="status"></p>
+  </div>
+</dialog>
+
+</body>
+</html>
